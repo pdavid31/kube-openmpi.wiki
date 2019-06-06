@@ -1,0 +1,1 @@
+[kubeadm init fails](https://github.com/kubernetes/kubeadm/issues/1380#issuecomment-459970197)
